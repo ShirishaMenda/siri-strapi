@@ -13,3 +13,5 @@
 ## How to run:
 - npm install
 - npm run develop
+
+https://www.loom.com/share/84771470c9a24dd58bb79f6eaeb6ed4b
